@@ -1,0 +1,7 @@
+-- category (catid PK, catname)
+-- book (bid PK, title, year, catid FK)
+-- author (autid PK, fn, ln)
+-- member (memid PK, name)
+-- member_phone (memid FK, phone)               PK = (memid + phone)
+-- book_authors (autid FK, bid FK)             PK = (autid + bid)
+-- borrows (bid FK, memid FK, bdate)           PK = (bid + memid + bdate)
